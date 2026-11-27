@@ -1,0 +1,17 @@
+# Datos de participantes de OAI (acuerdo de uso NDA): NUNCA subir
+datos_oai/
+salidas_1_2/oai_limpio_por_rodilla.csv
+salidas_1_3/estimaciones_oai_por_rodilla_NO_COMPARTIR.csv
+*NO_COMPARTIR*
+
+# Datos de entrenamiento: se descargan desde Zenodo (doi:10.5281/zenodo.7253458)
+datos_lavikainen/
+datos lavaiken/
+
+# Archivos temporales
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db
