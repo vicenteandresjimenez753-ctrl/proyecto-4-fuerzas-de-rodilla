@@ -1,0 +1,6 @@
+variable,entrenamiento_min,entrenamiento_mediana,entrenamiento_max,OAI_min,OAI_mediana,OAI_max,% rodillas OAI fuera de rango
+edad,19.0,25.0,84.0,45.0,61.0,79.0,0.0
+sexo_m,0.0,1.0,1.0,0.0,0.0,1.0,0.0
+peso_kg,44.9,69.1,98.0,41.6,80.5,135.5,15.83
+altura_m,1.47,1.73,1.99,1.48,1.67,1.9,0.0
+vel_marcha_20m,0.2,1.35,2.4,0.41,1.32,2.17,0.0

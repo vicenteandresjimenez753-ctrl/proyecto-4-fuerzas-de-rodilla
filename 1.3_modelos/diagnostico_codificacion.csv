@@ -1,0 +1,30 @@
+tabla,columna,descripcion,n,no_numericos,valores_no_numericos,min,max,negativos_tipicos_faltante
+enrollee,ageyears,Age in years,4796,0,,45.0,79.0,0
+enrollee,sex,Sex of subject at birth,4796,4796,F (2804); M (1992),,,0
+enrollee,e_cohort,Subcohort assignment,4796,0,,1.0,3.0,0
+oarisk,weight_met,Weight - Metric Unit,4796,4,<vacío> (4),41.6,135.5,0
+oarisk,height_av,Average height (mm),4796,84,<vacío> (84),1475.5,1904.0,0
+oarisk,bmi,body mass index of subject,4796,4,<vacío> (4),16.9,48.7,0
+oarisk,rkalnmt,"Right knee exam: alignment, degrees (valgus negative)",4796,148,<vacío> (148),-22.0,15.0,0
+oarisk,lkalnmt,"Left knee exam: alignment, degrees (valgus negative)",4796,126,<vacío> (126),-20.0,14.0,0
+oarisk,rkfhdeg,"Right knee exam: flexion/contracture/hyperextension, degrees (contracture positive)",4796,147,<vacío> (147),-15.0,40.0,0
+oarisk,lkfhdeg,"Left knee exam: flexion contracture/hyperextension, degrees (contracture positive)",4796,129,<vacío> (129),-20.0,30.0,0
+physfunct,w20mpace,20-meter walk: pace (m/sec),4796,21,<vacío> (21),0.245,2.173,0
+physfunct,cspace,Repeated chair stand: pace in stands/sec,4796,242,<vacío> (242),0.1,1.65,0
+physfunct,remaxf,"Isometric strength: right knee extension, MAX force (N)",4796,578,<vacío> (578),37.4,974.9,0
+physfunct,lemaxf,"Isometric strength: left knee extension, MAX force (N)",4796,583,<vacío> (583),19.2,901.0,0
+physfunct,rfmaxf,"Isometric strength: right knee flexion, MAX force (N)",4796,585,<vacío> (585),1.5,554.5,0
+physfunct,lfmaxf,"Isometric strength: left knee flexion, MAX force (N)",4796,590,<vacío> (590),0.6,589.1,0
+womac,womac_pain_right,Right Knee: Womac Pain Score (Calc),4796,3,<vacío> (3),0.0,20.0,0
+womac,womac_pain_left,Left Knee: Womac Pain Score (Calc),4796,0,,0.0,20.0,0
+womac,womac_stiffness_right,Right Knee: Womac Stiffness Score (Calc),4796,1,<vacío> (1),0.0,8.0,0
+womac,womac_stiffness_left,Left Knee: Womac Stiffness Score (Calc),4796,5,<vacío> (5),0.0,8.0,0
+womac,womac_disability_right,Right Knee: Womac Disability Score (Calc),4796,17,<vacío> (17),0.0,66.9,0
+womac,womac_disability_left,Left Knee: Womac Disability Score (Calc),4796,23,<vacío> (23),0.0,68.0,0
+womac,womac_total_right,Right Knee: Womac Total Score (Calc),4796,21,<vacío> (21),0.0,93.9,0
+womac,womac_total_left,Left Knee: Womac Total Score (Calc),4796,28,<vacío> (28),0.0,96.0,0
+kxr_sq,xrkl,Kellgren and Lawrence (grades 0- 4),13348,1,<vacío> (1),0.0,4.0,0
+kxr_sq,xrjsm,Joint space narrowing (OARSI grades 0- 3) medial compartment,13348,0,,0.0,3.0,0
+kxr_sq,xrjsl,Joint space narrowing (OARSI grades 0- 3) lateral compartment,13348,1,<vacío> (1),0.0,3.0,0
+kxr_jsw,mcmjsw,Medial minimum JSW (mm),6801,65,<vacío> (65),0.0,8.491,0
+xr_align,ftangle,"FTA (femoral tibial angle) from knee x-ray (degrees), limb alignment (anatomic axis)",6178,29,<vacío> (29),-16.33,8.25,0
