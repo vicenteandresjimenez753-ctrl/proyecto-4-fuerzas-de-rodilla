@@ -1,0 +1,11 @@
+objetivo,variable,coef_lineal_PC_por_DE
+total,Edad,-0.047274091059795825
+total,Sexo (hombre),0.15339912371819403
+total,Peso,0.04968741378818009
+total,Altura,-0.15202193262844527
+total,Velocidad de marcha,0.49843163939757634
+medial,Edad,-0.055073397500123765
+medial,Sexo (hombre),0.11737810882645372
+medial,Peso,-0.00681468447417442
+medial,Altura,-0.11125010142201837
+medial,Velocidad de marcha,0.33670862288888387
