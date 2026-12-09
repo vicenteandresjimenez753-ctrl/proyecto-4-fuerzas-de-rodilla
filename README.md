@@ -74,11 +74,11 @@ Los documentos con datos personales del investigador (por ejemplo, el informe de
 
 ## Bitácora
 
-Registro de avances, pendientes y decisiones, con las fechas del trabajo efectivo y de las entregas y revisiones
-documentadas. La planificación original del proyecto ubicaba la sub-etapa 1.1 desde el 28-09-2026; el trabajo comenzó
-el 08-10-2026, inicio formal de la práctica.
+Registro de avances, pendientes y decisiones, con las fechas del trabajo realizado y de las entregas y revisiones
+documentadas. El trabajo comenzó el 28-09-2026, según la planificación del proyecto. La entrega de la sub-etapa 1.1,
+planificada para el 09-10, se hizo el 24-10 porque la búsqueda y la lectura de los estudios tomaron más tiempo.
 
-### 08-10 al 23-10-2026 · Sub-etapa 1.1: revisión del estado del arte
+### 28-09 al 23-10-2026 · Sub-etapa 1.1: revisión del estado del arte
 - **Avance:** inducción al proyecto; creación de la cuenta en el NDA y solicitud de acceso a OAI; búsqueda bibliográfica
   y fichas de 10 estudios; tabla transversal de 11 variables predictoras; distinción entre KAM y fuerza de contacto.
 - **24-10:** entrega de la versión 1 de la 1.1.
@@ -147,4 +147,6 @@ el 08-10-2026, inicio formal de la práctica.
 
 Si usa este código, cite el dataset de entrenamiento y los cuatro datasets originales, y la Osteoarthritis Initiative
 según sus condiciones de uso.
+
+
 
