@@ -41,7 +41,8 @@ proyecto-4-fuerzas-de-rodilla/
 ├── 1.2_datos_oai/            ← informe, notebook ejecutado y salidas_1_2/ (resúmenes, sin datos por participante)
 ├── 1.3_modelos/              ← informe, notebook ejecutado, salidas_1_3/ y modelos_1_3/
 ├── 1.4_evaluacion/           ← informe, notebook ejecutado, salidas_1_4/ y modelos_1_4/
-└── 1.5_articulo/             ← borrador del artículo metodológico
+├── 1.5_articulo/             ← borrador del artículo metodológico
+└── entrega_final/            ← informes de Práctica I (sin datos personales) y un README que enlaza a cada sub-etapa
 ```
 
 | Sub-etapa | Informe vigente | Notebook | Resultados | Estado |
@@ -50,7 +51,7 @@ proyecto-4-fuerzas-de-rodilla/
 | 1.2 Datos OAI | `avance_1.2_v2.docx` | `etapa_1_2_oai.ipynb` | `salidas_1_2/` | Aprobada |
 | 1.3 Modelos | `avance_1.3_v2.docx` | `etapa_1_3_modelos.ipynb` | `salidas_1_3/`, `modelos_1_3/` | Aprobada |
 | 1.4 Evaluación | `avance_1.4_v2.docx` | `etapa_1_4_evaluacion.ipynb` | `salidas_1_4/`, `modelos_1_4/` | Aprobada |
-| 1.5 Artículo | `articulo_1.5_v2.docx` | — | — | Versión 2; pendiente revista, idioma y autoría |
+| 1.5 Artículo | `articulo_1.5_v2.docx` | — | — | Versión 2, con la autoría en formato IEEE |
 
 ## Cómo reproducir
 
@@ -70,7 +71,8 @@ proyecto-4-fuerzas-de-rodilla/
 Por el acuerdo de uso de datos de OAI/NDA no se suben datos de participantes:
 `datos_oai/`, `salidas_1_2/oai_limpio_por_rodilla.csv` y `salidas_1_3/estimaciones_oai_por_rodilla_NO_COMPARTIR.csv`.
 Tampoco se sube `datos_lavikainen/` (se descarga desde Zenodo). Todo esto está en `.gitignore`.
-Los documentos con datos personales del investigador (por ejemplo, el informe de práctica) tampoco se suben.
+Los documentos con datos personales del investigador tampoco se suben: los informes de práctica de `entrega_final/` van
+sin RUN ni teléfono.
 
 ## Bitácora
 
@@ -121,17 +123,56 @@ planificada para el 09-10, se hizo el 24-10 porque la búsqueda y la lectura de 
   interpretabilidad).
 - **02-12:** primer borrador del artículo metodológico (español, formato IEEE a dos columnas).
 
-### 05-12 al 11-12-2026 · Cierre de la Etapa 1
+### 05-12 al 09-12-2026 · Versión 2 de la 1.4 y del artículo
 - **Revisión de avance 4:** 1.4 aprobada con ajustes menores; el artículo requiere una versión 2.
 - **06-12:** 1.4 versión 2: validación cruzada anidada repetida (5 × 5 × 3), importancia con la fuerza en veces el peso
   corporal, ecuación en unidades originales con IC 95% y requisito de precisión de la velocidad (σ ≤ 0,12 m/s).
 - **06-12:** artículo versión 2 (los 8 puntos de la revisión 4) y repositorio público.
 - **Decisión:** la validación de la Etapa 2 se centrará en la velocidad de marcha medida por el wearable frente a una
   referencia cronometrada (desviación estándar ≤ 0,12 m/s y sesgo cuantificado).
-- **09-12 · Revisión de avance 5:** Etapa 1 técnicamente completa; ordenar el repositorio y actualizar este README.
-- **09-12:** limpieza del repositorio (una sola versión vigente por carpeta, nombres fijos, sin duplicados) y README al día.
-- **Pendiente:** reunión con el docente guía para definir revista de destino, idioma y autoría del artículo; luego,
-  ajustar plantilla, resumen y extensión. Con el artículo aprobado, iniciar la Etapa 2.
+- **07-12 · Revisión de avance 5:** Etapa 1 técnicamente completa; ordenar el repositorio, actualizar este README y
+  corregir el informe de Práctica I (100 horas).
+- **09-12:** limpieza del repositorio (una sola versión vigente por carpeta, sin duplicados), README al día y autoría del
+  artículo en formato IEEE.
+- **09-12:** informe de Práctica I (100 horas) corregido y entregado. No se publica en este repositorio porque contiene
+  datos personales.
+
+### 10-12 al 23-12-2026 · Cierre de la Etapa 1
+- **10-12 · Revisión de avance 6:** 11 de 16 observaciones cumplidas; quedan detalles de nombres y copias en el
+  repositorio y la fecha de la revisión 5 en esta bitácora.
+- **14-12:** eliminación de las copias de la 1.2 que quedaban en `1.3_modelos/`, `fig_por_grado_kl.png` movida a
+  `salidas_1_3/`, nombres sin espacios y carpeta `1.5_articulo/`.
+- **22-12:** entrega final: carpeta con los informes y notebooks de 1.1 a 1.5 y los dos informes de Práctica I, enviada
+  al docente guía, y carpeta `entrega_final/` en este repositorio.
+- **23-12 · Revisión de avance 7:** Etapa 1 lista para cerrar. Se retiran de la entrega los datos de participantes de OAI
+  que se habían copiado por error, se reemplaza el artículo de `1.5_articulo/` por la versión con la autoría corregida,
+  `entrega_final/` queda solo con los informes de práctica, se corrige el informe final y se agrega la sección
+  *Traspaso a la Etapa 2*.
+- **Etapa 1 cerrada (23-12-2026).** Pendientes que pasan a la Etapa 2: confirmar con el docente guía el orden de autores,
+  la revista de destino y el idioma del artículo; diseñar y construir el wearable, y validar la velocidad de marcha.
+
+## Traspaso a la Etapa 2
+
+**Modelo final (regresión lineal, sub-etapa 1.4):**
+
+```
+F_total [N] = 473,1 − 2,9·edad + 239,1·hombre + 35,9·peso − 1172,3·altura + 1049,6·velocidad
+```
+
+- **Rango de validez:** edad 19–84 años, peso 45–98 kg, altura 1,47–1,99 m y velocidad de marcha 0,2–2,4 m/s. Fuera de
+  ese rango la estimación es una extrapolación. En OAI, el 15,4% de las rodillas queda fuera, casi todas por un peso
+  superior a 98 kg.
+- **Requisito para el wearable:** medir la velocidad de marcha con una desviación estándar del error de 0,12 m/s o menor,
+  con el sesgo medido y corregido. Cada 0,1 m/s de error cambia la fuerza total estimada en unos 105 N.
+- **Limitaciones conocidas:**
+  - población de entrenamiento sana y relativamente joven, sin artrosis;
+  - fuerza de contacto obtenida por simulación musculoesquelética, no medida directamente;
+  - velocidad de marcha medida con protocolos distintos en el conjunto de entrenamiento (laboratorio) y en OAI
+    (caminata cronometrada de 20 m);
+  - el modelo no incluye la alineación de la extremidad, por lo que no describe diferencias asociadas a la artrosis.
+- **Acceso a datos:** el siguiente investigador debe tramitar **su propio acceso a OAI** en el NIMH Data Archive
+  (https://nda.nih.gov/oai/). No se le entregan datos de participantes; los archivos de OAI se regeneran ejecutando el
+  notebook de la 1.2 con esa cuenta. El conjunto de Lavikainen et al. se descarga desde Zenodo.
 
 ## Fuentes adicionales usadas (además de las del documento del proyecto)
 
@@ -147,6 +188,3 @@ planificada para el 09-10, se hizo el 24-10 porque la búsqueda y la lectura de 
 
 Si usa este código, cite el dataset de entrenamiento y los cuatro datasets originales, y la Osteoarthritis Initiative
 según sus condiciones de uso.
-
-
-
